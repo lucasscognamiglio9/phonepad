@@ -1,42 +1,37 @@
 # PhonePad
 
-Usá tu iPhone como mouse, teclado y pantalla remota de tu computadora.
+Use your iPhone as the mouse, keyboard and remote screen of your computer.
 
 https://github.com/user-attachments/assets/03121b01-74e9-431f-ac3c-bf9a1dab97cc
 
-Demo animada de 22 segundos de la interfaz actual en Linux. [Descargar el video](media/phonepad-demo.mp4).
+22-second demo of the current interface on Linux. [Download the video](media/phonepad-demo.mp4).
 
-## Qué hace
+## What it does
 
-- Mueve el cursor, hace scroll y transmite gestos multitáctiles.
-- Envía texto, dictado y atajos de teclado a la computadora.
-- Pasa texto entre los portapapeles del iPhone y la computadora. Enviar un mensaje conserva lo que tenías copiado.
-- Muestra la pantalla en vertical y horizontal.
-- Envía fotos y archivos. Puede pegarlos en la aplicación que tenga el foco y acepte ese contenido.
-- Desde cualquier app, Compartir > "Enviar a Phonepad" manda fotos y archivos al equipo. Un texto o un link va al portapapeles del equipo.
+- Moves the cursor, scrolls and sends multi-touch gestures.
+- Sends text, dictation and keyboard shortcuts.
+- Syncs text between the iPhone and computer clipboards.
+- Shows the screen in portrait and landscape.
+- Sends photos and files, and can paste them into the focused app. From any app, Share > "Enviar a Phonepad" sends them to the computer.
 
-Los gestos del escritorio dependen del sistema.
+## Status
 
-## Disponibilidad
+PhonePad is in testing. The iPhone app needs manual install and signing; it is not on the App Store yet. Linux with GNOME is the main target. Builds for Apple Silicon Macs and Windows x64 exist but are not validated on real machines yet.
 
-PhonePad está en pruebas. La app para iPhone requiere instalación y firma manual; todavía no está en la App Store.
+[Install and requirements](docs/instalacion.md).
 
-Linux con GNOME es el entorno principal de desarrollo. Hay candidatos compilados para Mac Apple Silicon y Windows x64; sus sesiones en equipos reales siguen pendientes de validación.
+## Stack
 
-[Instalación y requisitos](docs/instalacion.md).
-
-## Tecnologías
-
-| Componente | Tecnologías |
+| Part | Tech |
 | --- | --- |
-| App de iPhone | React Native, Expo y TypeScript |
-| Servidor de la computadora | Go |
-| Video | WebRTC; Python, GStreamer y PipeWire en Linux |
-| Gestos en Linux | libinput y uinput |
-| Conexión entre equipos | Tailscale y HTTPS |
+| iPhone app | React Native, Expo, TypeScript |
+| Computer server | Go |
+| Video | WebRTC; Python, GStreamer and PipeWire on Linux |
+| Linux gestures | libinput, uinput |
+| Connection | Tailscale, HTTPS |
 
-[Estructura y desarrollo](docs/desarrollo.md).
+[Structure and development](docs/desarrollo.md).
 
-## Problemas e ideas
+## Issues
 
-Usá [Issues](https://github.com/lucasscognamiglio9/phonepad/issues) para reportar problemas o proponer funciones. Incluí el sistema de la computadora y la versión de iOS.
+Report bugs or ideas in [Issues](https://github.com/lucasscognamiglio9/phonepad/issues), with your computer's OS and iOS version.
